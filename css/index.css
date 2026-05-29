@@ -1,0 +1,252 @@
+.header {
+    padding-top: 49px;
+    padding-bottom: 41px;
+}
+
+.header-icon {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.header-list {
+    margin-left: 455px;
+    margin-right: 165px;
+}
+.header-link {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 175%;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: #252b42;
+}
+
+.header-link:hover {
+    color: #ff6b6b;
+}
+
+.about {
+    text-align: center;
+    padding-top: 79px;
+    padding-bottom: 200px;
+    position: relative;
+   background-image: 
+   linear-gradient(
+            rgba(23, 16, 16, 0.6),
+            rgba(23, 16, 16, 0.6)
+        ),
+        url("../img/eat.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.about-subtitle {
+  font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0em;
+text-align: center;
+color: #f6f6f6;
+}
+
+.about-title {
+    font-family: "Poppins", sans-serif;
+font-weight: 700;
+font-size: 58px;
+line-height: 138%;
+letter-spacing: 0em;
+text-align: center;
+color: #fff;
+margin-left: 200px;
+margin-right: 205px;
+}
+
+.about-text {
+    font-family: "Montserrat", sans-serif;
+font-weight: 500;
+font-size: 24px;
+line-height: 158%;
+letter-spacing: 0.01em;
+text-align: center;
+color: #f6f6f6;
+margin-bottom: 54px;
+}
+
+.about-delivery {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0em;
+color: #fff;
+border: 1px solid #FA4A0C;
+border-radius: 30px;
+padding: 16px 0px;
+width: 236px;
+height: 68px;
+ background-color: #FA4A0C;
+}
+
+.about-menu {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0em;
+color: #fff;
+border: 1px solid #fff;
+border-radius: 30px;
+padding: 16px 0px;
+width: 236px;
+height: 68px;
+background-color: transparent;
+}
+
+
+.work {
+    padding: 41px 175px 197px 190px;
+}
+
+.work-title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 82%;
+    letter-spacing: 0em;
+    color: #000;
+    margin-left: 320px;
+}
+
+.work-login {
+    border-radius: 40px;
+    width: 250px;
+height: 506px;
+margin-top: 78px;
+}
+
+.work-menu {
+     margin-left: 100px;
+      border-radius: 40px;
+    width: 250px;
+height: 506px;
+margin-top: 78px;
+}
+
+.work-subtitle {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0em;
+color: #fa4a0c;
+    margin-top: 182px;
+}
+
+.work-description {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 40px;
+line-height: 143%;
+letter-spacing: 0.01em;
+color: #252b42;
+}
+
+.work-text {
+    font-family: "Montserrat", sans-serif;
+font-weight: 500;
+font-size: 24px;
+line-height: 158%;
+letter-spacing: 0.01em;
+color: #737373;
+}
+
+.order {
+    padding: 131px 190px 130px 190px;
+    background-image:
+   linear-gradient(
+            #252b42 40%,
+            #252b42 40%,
+        ),
+     url("../img/order.jpg");
+      background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.order-title {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 40px;
+line-height: 143%;
+letter-spacing: 0.01em;
+text-align: center;
+color: #fff;
+}
+
+.order-text {
+    font-family: "Montserrat", sans-serif;
+font-weight: 500;
+font-size: 24px;
+line-height: 158%;
+letter-spacing: 0.01em;
+text-align: center;
+color: #fff;
+}
+
+.order-play {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 16px;
+line-height: 175%;
+letter-spacing: 0.01em;
+color: #fff;
+background-color: #FA4A0C;
+margin-left: 290px;
+border-radius: 10px;
+padding: 18px 31px;
+width: 142px;
+height: 64px;
+}
+
+.order-btn1 {
+    font-family: "Montserrat", sans-serif;
+font-weight: 700;
+font-size: 16px;
+line-height: 175%;
+letter-spacing: 0.01em;
+color: #fff;
+background-color: transparent;
+border: 1px solid #fff;
+border-radius: 10px;
+padding: 18px 31px;
+height: 64px;
+}
+
+.footer {
+    padding: 78px 115px 78px 27px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-image {
+    width: 100px;
+    height: 50px;
+}
+
+.footer-text {
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+font-size: 12px;
+line-height: 150%;
+letter-spacing: 0.01em;
+text-align: right;
+color: #5c5c5c;
+}
